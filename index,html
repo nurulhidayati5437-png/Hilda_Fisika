@@ -1,0 +1,28 @@
+const soal = [
+  {
+    nomor: 1,
+    materi: "GLB",
+    pertanyaan:
+      "Sebuah mobil bergerak dengan kecepatan tetap 20 m/s. Berapakah jarak yang ditempuh selama 5 sekon?",
+    pilihan: [
+      "50 meter",
+      "75 meter",
+      "100 meter",
+      "125 meter"
+    ],
+    jawaban: 2
+  },
+  {
+    nomor: 2,
+    materi: "GLBB",
+    pertanyaan:
+      "Besaran yang menunjukkan perubahan kecepatan setiap satuan waktu adalah ...",
+    pilihan: [
+      "Jarak",
+      "Percepatan",
+      "Perpindahan",
+      "Kelajuan"
+    ],
+    jawaban: 1
+  }
+];
